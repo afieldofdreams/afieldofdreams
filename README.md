@@ -6,6 +6,22 @@ Head of Product at **SideLight AI**, building LLM systems for medical-legal work
 
 Before this: a decade of high-stakes systems. A Bayesian clinical triage engine at Babylon Health, the UK's first BSI-audited clinical chatbot, live in 12 countries. NHS risk stratification that cut unplanned readmissions by 35%. Automated underwriting at Forward Partners. Former commercial pilot, which is where the obsession with structured decision-making comes from.
 
+## Featured: FRED - Your Family Assistant
+
+**[Fred](https://hellofred.ai)**
+
+Fred is an AI agent for families. The assistant patterns we build for businesses, pointed at the admin of family life.
+
+Fred is a family assistant that lives in WhatsApp. Not another app, not another login. A contact in the place your family already talks. He is only ever at hellofred.ai — if you've met a Fred somewhere else, that's someone else's.
+
+You send him whatever comes at you. Forward the school email. Photograph the letter at the bottom of the book bag. Leave a voice note on the school run. Fred reads it, pulls out the dates and the things that need doing, and writes them into the calendar you already use.
+
+Then he does the part nobody else does. Every morning he sends a short brief of what's coming. Before a swim kit day or a trip deadline, he nudges. If two things collide, he spots the clash before you do, because he knows your schools' term dates as well as your own diary.
+
+Both parents text him from their own phones. One household, one calendar, one list of open jobs that either of you can tick off.
+
+More about how he works [here](https://hellofred.ai/how-it-works)
+
 ## Featured: DODAR
 
 **[DODAR](https://github.com/afieldofdreams/dodar)** · [dodar.crox.io](https://dodar.crox.io) · `pip install dodar`
@@ -16,9 +32,9 @@ Ships with a full benchmark comparing gated reasoning against baseline, chain-of
 
 ## Built at Crox
 
-Products and research from [crox.io/projects](https://crox.io/projects). We use what we sell.
+Other Products and research from [crox.io/projects](https://crox.io/projects). We use what we sell.
 
-- **[Fred](https://hellofred.ai)** — an AI agent for families. The assistant patterns we build for businesses, pointed at the admin of family life.
+
 - **[Canary](https://canary.crox.io)** — automated CQC monitoring for the UK care sector. Email alerts on inspection changes; AI analysis and a monthly national brief on Pro.
 - **[BBX](https://bbx.crox.io)** — a black-box recorder for AI. Captures every request and response your AI systems make, so "why did it do that?" is answered from evidence, not memory.
 - **[Radar](https://radar.crox.io)** — early visibility for care homes. Frontline observations become themes, themes become trends you can act on early.

@@ -10,8 +10,6 @@ Before this: a decade of high-stakes systems. A Bayesian clinical triage engine 
 
 **[Fred](https://hellofred.ai)**
 
-Fred is an AI agent for families. The assistant patterns we build for businesses, pointed at the admin of family life.
-
 Fred is a family assistant that lives in WhatsApp. Not another app, not another login. A contact in the place your family already talks. He is only ever at hellofred.ai — if you've met a Fred somewhere else, that's someone else's.
 
 You send him whatever comes at you. Forward the school email. Photograph the letter at the bottom of the book bag. Leave a voice note on the school run. Fred reads it, pulls out the dates and the things that need doing, and writes them into the calendar you already use.
@@ -21,6 +19,11 @@ Then he does the part nobody else does. Every morning he sends a short brief of 
 Both parents text him from their own phones. One household, one calendar, one list of open jobs that either of you can tick off.
 
 More about how he works [here](https://hellofred.ai/how-it-works)
+
+Socials
+[Instagram](https://www.instagram.com/fredyourfamilyassistant)
+[TikTok](https://www.tiktok.com/@familyfredmin)
+[YouTube](https://www.youtube.com/@FamilyFredmin)
 
 ## Featured: DODAR
 

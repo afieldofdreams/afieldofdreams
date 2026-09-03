@@ -18,10 +18,11 @@ Ships with a full benchmark comparing gated reasoning against baseline, chain-of
 
 Products and research from [crox.io/projects](https://crox.io/projects). We use what we sell.
 
+- **[Fred](https://hellofred.ai)** — an AI agent for families. The assistant patterns we build for businesses, pointed at the admin of family life.
 - **[Canary](https://canary.crox.io)** — automated CQC monitoring for the UK care sector. Email alerts on inspection changes; AI analysis and a monthly national brief on Pro.
 - **[BBX](https://bbx.crox.io)** — a black-box recorder for AI. Captures every request and response your AI systems make, so "why did it do that?" is answered from evidence, not memory.
 - **[Radar](https://radar.crox.io)** — early visibility for care homes. Frontline observations become themes, themes become trends you can act on early.
-- **[Fred](https://fred.crox.io)** — an AI agent for families. The assistant patterns we build for businesses, pointed at the admin of family life.
+
 
 ## Other public repos
 

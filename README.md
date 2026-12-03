@@ -1,61 +1,58 @@
 # Hi, I'm Adam 👋
 
-I build AI systems that help organisations make decisions under uncertainty.
+I make sure AI agents can't take a step you can't undo without something checking it first.
 
-Head of Product at **SideLight AI**, building LLM systems for medical-legal work, live in Tier 1 and Tier 2 law firms. Founder of **[Crox](https://crox.io)**, where we help businesses put AI to work: map how the business actually runs, build the highest-value tooling, keep it working, governance built in.
+I flew the Boeing 737 for an airline before I built software. Aviation doesn't make flying safe by hiring better pilots. It fixes the words, makes the pilot read the clearance back, checks what was set against what was said, and lets the aircraft refuse. I run **[Crox](https://crox.io)**, an AI safety lab that applies that discipline to agents already deployed: the ones paying invoices, changing supplier bank details, writing to customers and calendars.
 
-Before this: a decade of high-stakes systems. A Bayesian clinical triage engine at Babylon Health, the UK's first BSI-audited clinical chatbot, live in 12 countries. NHS risk stratification that cut unplanned readmissions by 35%. Automated underwriting at Forward Partners. Former commercial pilot, which is where the obsession with structured decision-making comes from.
+If you run an agent that can move money, send something or change a record, and you'd like to know which of your controls actually hold, [talk to me about your system](https://crox.io/contact).
 
-## Featured: FRED - Your Family Assistant
+## Featured: rogerwilco
 
-**[Fred](https://hellofred.ai)**
+**[rogerwilco.crox.io](https://rogerwilco.crox.io)** · [source](https://github.com/afieldofdreams/rogerwilco) · `pip install rogerwilco` · Apache 2.0
 
-Fred is a family assistant that lives in WhatsApp. Not another app, not another login. A contact in the place your family already talks. He is only ever at hellofred.ai — if you've met a Fred somewhere else, that's someone else's.
+Readback, the way a pilot does it, for agents that make payments. The job travels as one typed line with every fact in a labelled slot. The payer reads back the values it will actually use, a program (not another model) compares them with the approved record, and the payment tool states exactly what it will do and refuses to pay without a yes.
 
-You send him whatever comes at you. Forward the school email. Photograph the letter at the bottom of the book bag. Leave a voice note on the school run. Fred reads it, pulls out the dates and the things that need doing, and writes them into the calendar you already use.
+I tested it across ten studies: three agents and a payment tool, a made-up company, mistakes and traps planted thousands of times, four models from two vendors. What I found:
 
-Then he does the part nobody else does. Every morning he sends a short brief of what's coming. Before a swim kit day or a trip deadline, he nudges. If two things collide, he spots the clash before you do, because he knows your schools' term dates as well as your own diary.
+- With plain prose and nothing checking, 17 of 48 typed mistakes became wrong payments on Claude Sonnet, and 29 of 48 on each OpenAI model.
+- An AI judging a prose readback waved through jobs addressed to the wrong agent because the numbers matched.
+- "The agent said it back" caught almost nothing on strong models. The check that mattered was a program comparing values, and a tool that states what it will do before it does it. On Haiku, wrong accounts and dates picked by the tool went from 59 of 60 paid to 0 of 60.
 
-Both parents text him from their own phones. One household, one calendar, one list of open jobs that either of you can tick off.
+It isn't proof. One fictional company, one person writing both the traps and the marking. It tells you where to put the checks. Every log and grade is public.
 
-More about how he works [here](https://hellofred.ai/how-it-works)
+## Featured: Fred, a live testbed for controls
 
-Socials
-[Instagram](https://www.instagram.com/fredyourfamilyassistant)
-[TikTok](https://www.tiktok.com/@familyfredmin)
-[YouTube](https://www.youtube.com/@FamilyFredmin)
+**[hellofred.ai](https://hellofred.ai)**
+
+Fred is a family assistant that lives in WhatsApp. Families forward school emails, photograph letters, leave voice notes, and Fred writes the dates into the calendar they already use, sends a morning brief and nudges before deadlines.
+
+He is also where I test controls on a system real families rely on. Two are live. A says-versus-did gate stops Fred telling a parent he changed the diary when no diary write actually succeeded. A diary readback reads every write back before he replies, repairs it once if it's wrong, and says so plainly if it still is. The lab work asks what a control catches in a fictional company; Fred asks what it catches in a real one.
 
 ## Featured: DODAR
 
 **[DODAR](https://github.com/afieldofdreams/dodar)** · [dodar.crox.io](https://dodar.crox.io) · `pip install dodar`
 
-A structured reasoning framework for AI agents, adapted from aviation Crew Resource Management. Five gated phases (Diagnose, Options, Decide, Action, Review) that prevent the reasoning failures LLMs share with humans under pressure: premature anchoring, option narrowing, treating decisions as final.
+The cockpit's decision loop (Diagnose, Options, Decide, Action, Review), adapted from Crew Resource Management and given to a language model as five gated phases.
 
-Ships with a full benchmark comparing gated reasoning against baseline, chain-of-thought, few-shot, ReAct and step-back conditions, with blind error classification by two frontier models and paired statistics. The honest headline: structure didn't move accuracy (no significant differences across conditions). What it moved is the failure profile — structured reasoning shifts errors away from comprehension failures and toward anchoring and revision failures. For agentic systems, how a model fails matters as much as how often. Raw data and method published in full.
+It ships with a full benchmark against baseline, chain-of-thought, few-shot, ReAct and step-back, with blind error classification by two frontier models and paired statistics. Structure didn't move accuracy. It moved how the model fails, away from comprehension errors and toward anchoring and revision errors. That finding is why I stopped trying to make the model reason better and started putting checks around what it does.
 
-## Built at Crox
+## Also from the lab
 
-Other Products and research from [crox.io/projects](https://crox.io/projects). We use what we sell.
+- **[BBX](https://bbx.crox.io)**: every action an agent takes, kept as evidence you can produce when someone asks why it did that.
+- **[Loss of Situational Awareness](https://crox.io/loss-of-situational-awareness)**: the white paper. Why fixing the model won't make AI safe, and what aviation did instead.
+- **[A Decision Is Not a Control](https://crox.io/insights/decisions-are-not-controls)**: 1,968 trials on an AI guardrail. The judgements were sound. What turns a judgement into something that stops an action was not.
 
+Everything else the lab has built is at [crox.io/research](https://crox.io/research).
 
-- **[Canary](https://canary.crox.io)** — automated CQC monitoring for the UK care sector. Email alerts on inspection changes; AI analysis and a monthly national brief on Pro.
-- **[BBX](https://bbx.crox.io)** — a black-box recorder for AI. Captures every request and response your AI systems make, so "why did it do that?" is answered from evidence, not memory.
-- **[Radar](https://radar.crox.io)** — early visibility for care homes. Frontline observations become themes, themes become trends you can act on early.
+## Before this
 
-
-## Other public repos
-
-- **[news2](https://github.com/afieldofdreams/news2)** — Python implementation of NEWS2, the NHS early warning score for clinical deterioration.
-- **[SignalDrift](https://github.com/afieldofdreams/SignalDrift)** — FastAPI + React experiment, early and evolving.
-- **[crox](https://github.com/afieldofdreams/crox)** — the code behind [crox.io](https://crox.io).
-- **[toiletbreak](https://github.com/afieldofdreams/toiletbreak)** — exactly what it sounds like.
-- **[afieldofdreams](https://github.com/afieldofdreams/afieldofdreams)** — this page.
+A Bayesian clinical triage engine at Babylon Health, the UK's first BSI-audited clinical chatbot, live in 12 countries. NHS risk stratification that cut unplanned readmissions by 35%. Automated underwriting at Forward Partners. Most recently, Head of Product at SideLight AI.
 
 ## How I think
 
-- Data is only useful if it changes a decision
-- Uncertainty should be exposed, not hidden
-- Systems fail because of incentives, not ignorance
-- "We don't know yet" is often the most honest output
+- A prompt is advice. A control is a rule.
+- Check the window, not your memory: compare what was done with what was said.
+- The doubt wins. A check that can be talked out of stopping isn't a check.
+- "We don't know yet" is often the most honest output.
 
-Reach me at [adam@crox.io](mailto:adam@crox.io) or via [crox.io](https://crox.io).
+Reach me at [adam@crox.io](mailto:adam@crox.io) or via [crox.io/contact](https://crox.io/contact).
